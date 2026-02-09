@@ -1,0 +1,10 @@
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\bin\Debug\WindowsFormsApp3_Ödevv.exe.config
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\bin\Debug\WindowsFormsApp3_Ödevv.exe
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\bin\Debug\WindowsFormsApp3_Ödevv.pdb
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\obj\Debug\WindowsFormsApp3_Ödevv.csproj.AssemblyReference.cache
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\obj\Debug\WindowsFormsApp3_Ödevv.Form1.resources
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\obj\Debug\WindowsFormsApp3_Ödevv.Properties.Resources.resources
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\obj\Debug\WindowsFormsApp3_Ödevv.csproj.GenerateResource.cache
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\obj\Debug\WindowsFormsApp3_Ödevv.csproj.CoreCompileInputs.cache
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\obj\Debug\WindowsFormsApp3_Ödevv.exe
+C:\Users\ozgur\source\repos\WindowsFormsApp3_Ödevv\WindowsFormsApp3_Ödevv\obj\Debug\WindowsFormsApp3_Ödevv.pdb
